@@ -14,6 +14,6 @@ Battery capacity=Maximum current consumption x No. of working hours=300x2x1=600 
 
 |Sl No.|Selected motor type|Torque(in kg-cm)|rpm|Current consumption|Voltage required|
 |-|-|-|-|-|-|
-|1.|DC Motor-1|27.5|12|300 mA|12 V|
-|2.|DC Motor-2|27.5|12|300 mA|12 V|
-|3.|DC Motor-3|27.5|12|300 mA|12 V|
+|1.|DC Motor-1|16|12|300 mA|12 V|
+|2.|DC Motor-2|16|12|300 mA|12 V|
+|3.|DC Motor-3|16|12|300 mA|12 V|
