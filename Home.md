@@ -1,4 +1,4 @@
-The total number of motors used are 3.  
+The total number of motors used are 2.  
 *DC Motor  
 *Mass of shaft(m)=100g=0.1 kg  
 *Radius of the shaft(r)=0.75 cm  
@@ -16,4 +16,4 @@ Battery capacity=Maximum current consumption x No. of working hours=300x2x1=600 
 |-|-|-|-|-|-|
 |1.|DC Motor-1|16|12|300 mA|12 V|
 |2.|DC Motor-2|16|12|300 mA|12 V|
-|3.|DC Motor-3|16|12|300 mA|12 V|
+
