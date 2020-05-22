@@ -7,7 +7,7 @@ The total number of motors used are 2.
 *Factor of safety(f)=1.5  
 *Force=Torque/r=12/0.75=16  
 *Torque=12 kg-cm  
-*DC Motor:3.5 rated rpm at 12 V  
+*DC Motor:10 rated rpm at 12 V  
 *Maximum current consumed by DC Motor=300 mA  
 Battery capacity=Maximum current consumption x No. of working hours=300x2x1=600 mAh  
 *A battery of 12 V is required  
